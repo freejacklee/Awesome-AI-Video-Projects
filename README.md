@@ -117,6 +117,7 @@ This repository mainly collects some mainstream AI video projects currently on t
 - 32、Lumen5
 - 33、Make-A-Video by Meta AI
 - 34、Designs.ai 
+- 35、[LobbyClip](https://www.lobbyclip.com/) — 两张照片生成朋友、情侣或宠物的 Hotel Lobby 风格双人短片，可导出 1–15 秒、480p/720p MP4。
 
 ## AI Funding Rounds
 
